@@ -1,0 +1,6 @@
+{
+  "name": "Contenzo",
+  "description": "Contenzo is a premium enterprise SaaS marketplace for guest posts, link insertions, press releases, and digital PR. Buy direct, no middlemen, better prices.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
